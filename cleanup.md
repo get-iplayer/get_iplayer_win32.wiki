@@ -1,6 +1,6 @@
 ## Clean up previous Windows installation
 
-The get_iplayer installer attempts to clean up the previous installation for the current user. The current user is the logged-in user (if that user is in the system Administrators group) or else the user account used to elevate privileges in order to run the installer.  If that is not the account you use with get_iplayer (e.g., you are using a separate administrator account for installation), see below for instructions on how to manually clean up the previous installation.
+The get_iplayer installer attempts to clean up the previous installation for the current user. The current user is the logged-in user if that user is in the system Administrators group, or else the user account used to elevate privileges in order to run the installer.  If that is not the account you use with get_iplayer (e.g., you are using a separate administrator account for installation), see below for instructions on how to manually clean up the previous installation.
 
 1. Remove obsolete system profile directory (if it exists):
 
